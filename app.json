@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "task-timer-app",
-    "slug": "task-timer-app",
+    "name": "Task Cats",
+    "slug": "task-cats",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -19,14 +19,14 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.thegetz1995.taskcats"
     },
     "web": {
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
       [
         "expo-splash-screen",
         {
@@ -41,8 +41,13 @@
       ]
     ],
     "experiments": {
-      "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e42969d5-9045-4244-9a25-6a3968c8727b"
+      }
+    },
+    "owner": "thegetz1995"
   }
 }
